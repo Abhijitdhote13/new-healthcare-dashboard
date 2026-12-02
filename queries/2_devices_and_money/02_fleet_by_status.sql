@@ -1,0 +1,11 @@
+-- title: Fleet by status
+-- chart: bar
+-- x: device_status
+-- y: devices
+-- question: B1
+-- takeaway: 
+-- needs: device_status, devices
+--
+-- TO DO: write your query below, then press 'Refresh data'.
+-- Test it in MySQL Workbench first. Keep the header lines above.
+

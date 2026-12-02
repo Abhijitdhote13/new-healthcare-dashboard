@@ -1,0 +1,12 @@
+-- title: Denied dollars by reason
+-- chart: bar
+-- x: denial_reason
+-- y: denied_usd
+-- horizontal: yes
+-- question: B4
+-- takeaway: 
+-- needs: denial_reason, denied_usd
+--
+-- TO DO: write your query below, then press 'Refresh data'.
+-- Test it in MySQL Workbench first. Keep the header lines above.
+

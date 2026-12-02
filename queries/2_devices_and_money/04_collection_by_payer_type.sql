@@ -1,0 +1,12 @@
+-- title: Collection % by payer type and year
+-- chart: line
+-- x: year
+-- y: collection_pct
+-- color: payer_type
+-- question: B3
+-- takeaway: 
+-- needs: year (text), payer_type, collection_pct
+--
+-- TO DO: write your query below, then press 'Refresh data'.
+-- Test it in MySQL Workbench first. Keep the header lines above.
+

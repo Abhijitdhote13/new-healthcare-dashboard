@@ -1,0 +1,11 @@
+-- title: Average days per leg
+-- chart: bar
+-- x: leg
+-- y: avg_days
+-- question: A3
+-- takeaway: 
+-- needs: leg, avg_days  (one row per leg, in order)
+--
+-- TO DO: write your query below, then press 'Refresh data'.
+-- Test it in MySQL Workbench first. Keep the header lines above.
+

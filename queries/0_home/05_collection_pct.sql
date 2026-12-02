@@ -1,0 +1,11 @@
+-- title: Collection %
+-- chart: kpi
+-- y: collection_pct
+-- suffix: %
+-- question: B3 (Student B)
+-- takeaway: 
+-- needs: collection_pct
+--
+-- TO DO: write your query below, then press 'Refresh data'.
+-- Test it in MySQL Workbench first. Keep the header lines above.
+

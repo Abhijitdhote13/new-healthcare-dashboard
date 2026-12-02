@@ -1,0 +1,12 @@
+-- title: Out-of-state reads per physician (top 10)
+-- chart: bar
+-- x: physician
+-- y: read_count
+-- horizontal: yes
+-- question: A5
+-- takeaway: 
+-- needs: physician, read_count
+--
+-- TO DO: write your query below, then press 'Refresh data'.
+-- Test it in MySQL Workbench first. Keep the header lines above.
+

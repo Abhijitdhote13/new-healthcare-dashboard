@@ -1,0 +1,11 @@
+-- title: Cancellation rate by order source
+-- chart: bar
+-- x: order_source
+-- y: cancel_pct
+-- question: A4
+-- takeaway: 
+-- needs: order_source, cancel_pct
+--
+-- TO DO: write your query below, then press 'Refresh data'.
+-- Test it in MySQL Workbench first. Keep the header lines above.
+

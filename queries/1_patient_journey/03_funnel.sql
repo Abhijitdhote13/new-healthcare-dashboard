@@ -1,0 +1,12 @@
+-- title: The funnel: how far orders get
+-- chart: bar
+-- x: stage
+-- y: orders
+-- horizontal: yes
+-- question: A2
+-- takeaway: 
+-- needs: stage, orders  (one row per stage, in order)
+--
+-- TO DO: write your query below, then press 'Refresh data'.
+-- Test it in MySQL Workbench first. Keep the header lines above.
+

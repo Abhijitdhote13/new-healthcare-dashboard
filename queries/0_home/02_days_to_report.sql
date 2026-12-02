@@ -1,0 +1,11 @@
+-- title: Days to report
+-- chart: kpi
+-- y: days
+-- suffix:  days
+-- question: A3 (Student A)
+-- takeaway: 
+-- needs: days
+--
+-- TO DO: write your query below, then press 'Refresh data'.
+-- Test it in MySQL Workbench first. Keep the header lines above.
+

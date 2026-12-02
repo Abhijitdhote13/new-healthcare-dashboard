@@ -1,0 +1,13 @@
+-- title: Devices bought vs lost, per year
+-- chart: bar
+-- x: year
+-- y: devices
+-- color: what
+-- stack: no
+-- question: B2
+-- takeaway: 
+-- needs: year (text), what ('Bought' or 'Lost'), devices
+--
+-- TO DO: write your query below, then press 'Refresh data'.
+-- Test it in MySQL Workbench first. Keep the header lines above.
+
